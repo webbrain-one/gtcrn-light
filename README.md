@@ -1,3 +1,5 @@
+
+
 # GTCRN-Light v3
 
 > Lightweight, deployment-friendly reimplementation of GTCRN for single-channel speech enhancement.
@@ -130,7 +132,7 @@ More detailed recipes are summarised in `轻量化文档.md`.
 ### 6.1 Batch inference (spectrogram version)
 
 ```bash
-python tools/batch_infer_gtcrn_spec_light.py   --ckpt /path/to/your/best_model_xxx.tar   --in_dir  ../data/test/noisy   --out_dir ../SEtrain/outs/gtcrn_spec_test_light3   --sr 16000 --n_fft 512 --hop 256 --win 512 --device cuda
+python tools/batch_infer_gtcrn_e2e.py   --ckpt /path/to/your/best_model_xxx.tar   --in_dir  ../data/test/noisy   --out_dir ../SEtrain/outs/gtcrn_spec_test_light3   --sr 16000 --device cuda
 ```
 
 This script reads all noisy `.wav` files from `--in_dir`, applies the model and writes enhanced files to `--out_dir`.
@@ -192,5 +194,3 @@ This repository is a lightweight, engineering-oriented reimplementation built on
 This work main thanks to https://github.com/lililili60
 
 If you use this repo in academic work, please consider citing both the original GTCRN paper and this repository.
-
-
